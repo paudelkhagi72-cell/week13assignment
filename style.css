@@ -1,0 +1,229 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+/* Base styles (Default Light Mode) */
+body {
+    background-color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #333333;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Dark Mode Styles (Activated by JS classList.toggle("dark-mode")) */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode .card {
+    background-color: #181818;
+    border-color: #333333;
+}
+
+body.dark-mode .alert-text {
+    color: #b3b3b3;
+}
+
+/* Main title */
+#main-title {
+    color: #1db954;
+    text-align: center;
+}
+
+/* Notice text */
+.alert-text {
+    color: #555555;
+    text-align: center;
+}
+
+/* Header layout */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+}
+
+/* Theme toggle button styling */
+#theme-toggle {
+    background-color: #1db954;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    min-height: 44px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#theme-toggle:hover {
+    opacity: 0.9;
+}
+
+/* Week 7 - Navigation Flexbox */
+nav,
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+}
+
+nav a,
+.nav-menu a {
+    color: #1db954;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+/* Week 7 - Horizontal Card Layout */
+.content-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* Card design */
+.card {
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    border: 2px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 400px;
+    flex: 1 1 250px;
+    margin: 0;
+    text-align: center;
+}
+
+/* Card text spacing */
+.card h1,
+.card h2 {
+    margin-bottom: 20px;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+.card button {
+    margin-right: 15px;
+    min-height: 44px;
+}
+
+/* Week 7 - Fix Image Overflow */
+.card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Keep SVG photos responsive too */
+.card svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Contact form */
+input,
+textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 44px;
+}
+
+/* Week 12/13 - Hobby List & Gallery Styling */
+#hobby-list ul {
+    text-align: left;
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+#hobby-list li {
+    margin-bottom: 6px;
+}
+
+#gallery-desc {
+    margin-top: 12px;
+    margin-bottom: 14px;
+    font-size: 0.95rem;
+}
+
+#next-btn {
+    background-color: #1db954;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    min-height: 44px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 0;
+}
+
+#next-btn:hover {
+    opacity: 0.9;
+}
+
+/* Week 13 - Mobile Responsive Styles */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 16px;
+    }
+
+    #main-title {
+        font-size: 1.6rem;
+    }
+
+    nav,
+    .nav-menu {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 10px 16px;
+    }
+
+    nav a,
+    .nav-menu a {
+        justify-content: center;
+        padding: 8px 12px;
+    }
+
+    .content-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px;
+        gap: 16px;
+    }
+
+    .card {
+        max-width: 100%;
+        flex: 1 1 auto;
+        padding: 16px;
+    }
+
+    button {
+        min-height: 44px;
+    }
+}
